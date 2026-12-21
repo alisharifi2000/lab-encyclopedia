@@ -1,0 +1,196 @@
+/* ==========================================================================
+   Azmayeshnameh / MedLab Atlas — design tokens
+   Three layers: primitive → semantic → component.
+   Source of truth: DESIGN.md
+   ========================================================================== */
+
+:root {
+  /* ---------- Primitive: color ---------- */
+  --c-paper: #fbfaf7;
+  --c-white: #ffffff;
+  --c-ink-900: #14202b;
+  --c-ink-700: #44525f;
+  --c-ink-400: #626d76;
+  --c-rule: #d9d5cb;
+  --c-rule-soft: #e9e5dc;
+  --c-blue-900: #0b3a5b;
+  --c-blue-800: #0f4a70;
+  --c-blue-100: #e8eef3;
+  --c-cobalt-900: #163e5c;
+  --c-cobalt-800: #1b4f72;
+  --c-cobalt-700: #23648f;
+  --c-cobalt-100: #e5eff6;
+  --c-teal-700: #0b6e6d;
+  --c-teal-600: #0e7c7b;
+  --c-teal-500: #2ca6a4;
+  --c-teal-100: #e6f2f1;
+  --c-magenta-700: #b0245f;
+  --c-magenta-600: #c43a73;
+  --c-magenta-100: #f8e9f0;
+  --c-amber-700: #8a5a00;
+  --c-amber-500: #b7791f;
+  --c-amber-100: #f7eedc;
+  --c-red-700: #b3261e;
+  --c-red-100: #fae9e6;
+  --c-low-700: #315f8c;
+  --c-low-100: #e7eff6;
+  --c-night: #102431;
+  --c-night-2: #173340;
+  --c-night-rule: #31505d;
+
+  /* ---------- Primitive: type ---------- */
+  --f-display: 'IRANSansWeb', Tahoma, sans-serif;
+  --f-body: 'IRANSansWeb', Tahoma, system-ui, -apple-system, sans-serif;
+  --f-mono: 'IBM Plex Mono', 'IRANSansWeb', Consolas, 'Courier New', monospace;
+  --fs-display: clamp(2.2rem, 1.45rem + 2.6vw, 3.75rem);
+  --fs-h2: clamp(1.7rem, 1.35rem + 1.3vw, 2.45rem);
+  --fs-h3: clamp(1.12rem, 1.04rem + 0.42vw, 1.42rem);
+  --fs-h4: clamp(1rem, 0.96rem + 0.2vw, 1.14rem);
+  --fs-lead: clamp(1rem, 0.95rem + 0.25vw, 1.17rem);
+  --fs-body: 1rem;
+  --fs-sm: 0.875rem;
+  --fs-xs: 0.75rem;
+  --fs-2xs: 0.6875rem;
+  --lh-display: 1.42;
+  --lh-heading: 1.55;
+  --lh-body: 1.88;
+  --lh-tight: 1.35;
+  --tracking-label: 0.08em;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semi: 600;
+  --weight-bold: 700;
+
+  /* ---------- Primitive: space / shape ---------- */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.25rem;
+  --s-6: 1.5rem;
+  --s-8: 2rem;
+  --s-10: 2.5rem;
+  --s-12: 3rem;
+  --s-16: 4rem;
+  --s-20: 5rem;
+  --s-24: 6rem;
+  --s-30: 7.5rem;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --border-hair: 1px;
+  --border-strong: 2px;
+  --dur-fast: 150ms;
+  --dur-base: 240ms;
+  --dur-slow: 560ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+
+  /* ---------- Semantic: surfaces & text ---------- */
+  --bg-page: var(--c-paper);
+  --bg-surface: var(--c-white);
+  --bg-subtle: var(--c-blue-100);
+  --bg-inset: #f4f1ea;
+  --bg-inverse: var(--c-blue-900);
+  --bg-inverse-deep: var(--c-night);
+  --text-primary: var(--c-ink-900);
+  --text-secondary: var(--c-ink-700);
+  --text-tertiary: var(--c-ink-400);
+  --text-inverse: var(--c-paper);
+  --text-inverse-soft: #c8d6dd;
+  --text-footer-muted: #9cb3bf;
+  --text-link: var(--c-blue-900);
+  --border-default: var(--c-rule);
+  --border-soft: var(--c-rule-soft);
+  --border-inverse: var(--c-night-rule);
+  --accent-primary: var(--c-blue-900);
+  --accent-secondary: var(--c-teal-700);
+  --accent-highlight: var(--c-magenta-700);
+  --accent-warm: var(--c-amber-700);
+  --focus-ring: var(--c-magenta-700);
+
+  /* ---------- Semantic: status ---------- */
+  --status-normal: var(--c-teal-700);
+  --status-normal-bg: var(--c-teal-100);
+  --status-normal-solid: var(--c-teal-600);
+  --status-borderline: var(--c-amber-700);
+  --status-borderline-bg: var(--c-amber-100);
+  --status-borderline-solid: var(--c-amber-500);
+  --status-high: var(--c-red-700);
+  --status-high-bg: var(--c-red-100);
+  --status-high-solid: #c9483e;
+  --status-low: var(--c-low-700);
+  --status-low-bg: var(--c-low-100);
+  --status-low-solid: #4f82ae;
+
+  /* ---------- Component tokens ---------- */
+  --header-height: 72px;
+  --container-max: 1280px;
+  --container-pad: clamp(1.25rem, 3.8vw, 3.5rem);
+  --section-pad: clamp(4rem, 8vw, 7.5rem);
+  --section-pad-tight: clamp(2.75rem, 5vw, 4.5rem);
+  --control-height: 2.75rem;
+  --control-height-lg: 3.5rem;
+  --button-bg: var(--c-blue-900);
+  --button-fg: var(--c-paper);
+  --button-bg-hover: var(--c-blue-800);
+  --button-outline: var(--c-rule);
+  --card-bg: var(--bg-surface);
+  --card-border: var(--border-default);
+  --card-radius: var(--radius-md);
+  --card-pad: clamp(1.25rem, 2.2vw, 2rem);
+  --card-shadow: none;
+  --card-shadow-hover: 0 6px 18px rgba(20, 32, 43, 0.06);
+  --shadow-dropdown: 0 18px 44px rgba(20, 32, 43, 0.14);
+  --shadow-dialog: 0 30px 80px rgba(16, 36, 49, 0.32);
+  --overlay-backdrop: rgba(16, 36, 49, 0.68);
+  --overlay-soft: rgba(255, 255, 255, 0.58);
+  --overlay-plate: rgba(251, 250, 247, 0.06);
+  --overlay-plate-faint: rgba(251, 250, 247, 0.035);
+  --chip-bg: transparent;
+  --chip-border: var(--border-default);
+  --chip-fg: var(--text-primary);
+  --chip-active-bg: var(--c-blue-900);
+  --chip-active-fg: var(--c-paper);
+  --plate-bg: var(--c-blue-900);
+  --plate-fg: var(--c-paper);
+  --plate-muted: #bcd0db;
+  --plate-rule: #365b71;
+  --plate-status-normal: #59d2cd;
+  --plate-status-borderline: #e5b04a;
+  --plate-status-high: #ff9a91;
+  --plate-status-low: #9bc7ec;
+  --chart-grid: #e5e1d8;
+  --chart-axis: #69737c;
+  --print-border: #b8b8b8;
+  --print-border-soft: #999999;
+
+  /* Audience accent: public = clinical teal; pro = laboratory cobalt. */
+  --aud-accent: var(--c-teal-700);
+  --aud-accent-solid: var(--c-teal-600);
+  --aud-accent-dark: #095a59;
+  --aud-tint: var(--c-teal-100);
+  --aud-contrast: var(--c-paper);
+}
+
+html[data-aud='pro'] {
+  --aud-accent: var(--c-cobalt-800);
+  --aud-accent-solid: var(--c-cobalt-700);
+  --aud-accent-dark: var(--c-cobalt-900);
+  --aud-tint: var(--c-cobalt-100);
+  --aud-contrast: var(--c-paper);
+  --accent-secondary: var(--c-cobalt-800);
+  --plate-bg: var(--c-cobalt-900);
+  --plate-rule: #35546c;
+  --plate-muted: #c4d6e2;
+}
+
+@media (max-width: 720px) {
+  :root {
+    --header-height: 64px;
+    --section-pad: clamp(3.25rem, 10vw, 5rem);
+    --control-height: 2.875rem;
+  }
+}

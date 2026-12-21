@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">نشان آزمایش‌نامه</title>
+  <desc id="logoDesc">حلقهٔ درپوش و لولهٔ آزمایش با خط بازهٔ مرجع؛ نشان دانشنامهٔ آزمایش‌های پزشکی.</desc>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#FBFAF7"/>
+  <circle cx="32" cy="17.5" r="9.2" fill="none" stroke="#0B3A5B" stroke-width="3.4"/>
+  <path d="M23.2 20.5h17.6v22.2c0 6.1-4.1 10.4-8.8 10.4s-8.8-4.3-8.8-10.4V20.5Z" fill="#0B3A5B" fill-opacity=".06" stroke="#0B3A5B" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M25.8 41h12.4v4.3c0 4.4-3 7-6.2 7s-6.2-2.6-6.2-7V41Z" fill="#0E7C7B"/>
+  <path d="M18.8 41h26.4" stroke="#0B3A5B" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="45.2" cy="41" r="3.2" fill="#B0245F" stroke="#FBFAF7" stroke-width="1.6"/>
+  <path d="M28.7 27.2v8" stroke="#0B3A5B" stroke-width="2" stroke-linecap="round" opacity=".64"/>
+</svg>
