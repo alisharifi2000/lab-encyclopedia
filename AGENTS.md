@@ -4,8 +4,8 @@ These instructions apply to the whole repository. Read `DESIGN.md` before changi
 
 ## Current state
 
-- `UI/version2/` is the single active UI. The former `UI/version1/` baseline and its archive were removed on client request (2026-12-21); do not recreate them.
-- `UI/version2/` is the active redesign: static vanilla HTML/CSS/JS, Persian RTL, desktop-first at 1440×900.
+- The repository root is the single active site (GitHub Pages ready). The former `UI/version1/` baseline and its archive were removed on client request (2026-12-21); do not recreate them.
+- The root site is static vanilla HTML/CSS/JS, Persian RTL, desktop-first at 1440×900, served from `/index.html` with root-relative asset paths.
 - **UI freeze (client instruction):** the client explicitly said the current page is perfect and not to change it. Do not apply the unused “Clinical Atlas Index” redesign blueprint in `docs/SENIOR_REVIEW_LOG.md` unless the client explicitly asks. Keep existing page structure, palette, home hero+paths, tabs, and load-more behavior.
 - New approved additions after the freeze: a floating static «از هوش مصنوعی بپرسید» demo (non-modal popover on every page), a seventh tab «خطرسنجی» (`#calculators`) with FIB-4/Framingham/BMI/eGFR, and «روش جدید آزمایش» badges on hs-Troponin I and hs-CRP. Keep these inside the approved visual language.
 - Bilingual Persian/English layer is implemented: header/mobile flag switch (Iran `ir.svg` for fa, Great Britain `gb.svg` for en; circle-flags MIT), persisted in `localStorage.medlab_lang`. English uses `lang=en`, `dir=ltr`, Latin digits and a Latin font stack; Persian default is unchanged. Architecture/QA: `docs/BILINGUAL.md`.
@@ -14,10 +14,10 @@ These instructions apply to the whole repository. Read `DESIGN.md` before changi
 ## Stack and constraints
 
 - No framework, no bundler, no backend, no package install required. Open with a static server:
-  `python -m http.server 8766 --bind 127.0.0.1 --directory UI/version2`
+  `python -m http.server 8766 --bind 127.0.0.1`
 - External scripts: pinned `d3@7.9.0` and `echarts@5.5.1` from jsDelivr. Google Fonts only for `IBM Plex Mono`.
 - Persian font is self-hosted IRANSansWeb FaNum (`css/fonts.css`, `assets/fonts/`). Do not replace it with Inter/Vazirmatn/Noto. IBM Plex Mono is for Latin labels/abbreviations/codes only.
-- Dataset lives in `UI/version2/js/{data,clinical-meta,packages-conditions}.js` (inherited from the original baseline; the v1 directory is removed). Do not invent medical values, reviewers, prices, or claims.
+- Dataset lives in `js/{data,clinical-meta,packages-conditions}.js` (inherited from the original baseline; the v1 directory is removed). Do not invent medical values, reviewers, prices, or claims.
 - `js/catalog-meta.js` holds derived presentation metadata (organ-to-test mapping, aliases, category palette, plate samples, condition icons). Keep it derived, not a second clinical dataset.
 
 ## Design rules
@@ -89,9 +89,9 @@ These instructions apply to the whole repository. Read `DESIGN.md` before changi
 
 Run before claiming completion:
 
-1. `node --check UI/version2/js/app.js` and `charts.js`, `catalog-meta.js`, `tools.js`.
-2. Grep raw hex in `UI/version2/css/styles.css` and `tools.css` → none.
-3. Serve `UI/version2` on `127.0.0.1:8766`; use Playwright at 1440×900:
+1. `node --check js/app.js` and `charts.js`, `catalog-meta.js`, `tools.js`.
+2. Grep raw hex in `css/styles.css` and `tools.css` → none.
+3. Serve the repository root on `127.0.0.1:8766`; use Playwright at 1440×900:
    - seven tabs: one panel each, active nav/title, no horizontal overflow, chart canvases non-zero on data tab;
    - search dialog: default list, query “تیروئید” + Enter → `#test/tsh`; test Arabic-letter normalization/aliases;
    - package dialog opens, included test navigates to detail; CTA filters tests to package;
@@ -109,9 +109,9 @@ Run before claiming completion:
 ## Files to read first
 
 - `DESIGN.md`
-- `UI/version2/index.html`
-- `UI/version2/css/tokens.css`
-- `UI/version2/js/app.js` (`state`, `route`, `showTab`, `bindCombobox`, `renderDetail`, `updateSimulator`, `setupDetailInteractions`)
-- `UI/version2/js/charts.js`
-- `UI/version2/js/tools.js`, `UI/version2/css/tools.css`, `docs/CLINICAL_TOOLS.md`, `docs/AI_CHAT_REFERENCES.md`
-- `UI/version2/js/i18n.js`, `en-ui.js`, `en-data-tests.js`, `en-data-packages.js`, `docs/BILINGUAL.md`, `assets/icons/flags/`
+- `index.html`
+- `css/tokens.css`
+- `js/app.js` (`state`, `route`, `showTab`, `bindCombobox`, `renderDetail`, `updateSimulator`, `setupDetailInteractions`)
+- `js/charts.js`
+- `js/tools.js`, `css/tools.css`, `docs/CLINICAL_TOOLS.md`, `docs/AI_CHAT_REFERENCES.md`
+- `js/i18n.js`, `js/en-ui.js`, `js/en-data-tests.js`, `js/en-data-packages.js`, `docs/BILINGUAL.md`, `assets/icons/flags/`

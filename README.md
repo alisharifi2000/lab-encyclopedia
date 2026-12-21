@@ -7,15 +7,19 @@ A Persian RTL / English LTR, dual-audience encyclopedia UI for medical laborator
 ## View it
 
 ```powershell
-python -m http.server 8766 --bind 127.0.0.1 --directory UI/version2
+python -m http.server 8766 --bind 127.0.0.1
 ```
 
 Open `http://127.0.0.1:8766/`.
 
-- **Active site:** `UI/version2/` (single active implementation; the former `UI/version1/` baseline and its archive were removed on client request)
+- **Active site:** repository root — GitHub Pages ready (`index.html`, `assets/`, `css/`, `js/`, `robots.txt`, `_headers`, `.nojekyll`). The former `UI/version1/` baseline and its archive were removed on client request.
 - **Design system:** `DESIGN.md`
 - **Project instructions for agents:** `AGENTS.md` (the requested `agent.md`; Windows filenames are case-insensitive)
 - **Senior advisor ledger:** `docs/SENIOR_REVIEW_LOG.md`
+
+### GitHub Pages
+
+The site is structured for project Pages at **https://alisharifi2000.github.io/lab-encyclopedia/**. In the GitHub repository: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**. `.nojekyll` is included so the static files are served as-is; all in-app links/assets are relative so the `/lab-encyclopedia/` subpath works.
 
 ## What is inside
 
@@ -40,10 +44,10 @@ Open `http://127.0.0.1:8766/`.
 - **Original logo and favicon:** tube + ring cap + teal liquid + magenta reference tick.
 - **Anatomical body atlas:** `assets/anatomy-body.svg` adapted from the MIT-licensed **Body Atlas** project (full-body silhouette + internal organs) with D3 hotspots, leader lines, and a list alternative. Credits/licences in `assets/ANATOMY_SOURCE.md` and `assets/anatomy-LICENSE.txt`.
 - **Lucide icon set (ISC):** all interface icons are vendored from Lucide; no emoji. Licence in `LICENSES/lucide-ISC.txt`.
-- **Health Icons organ/lab glyphs (CC0):** filled 24px organ and lab glyphs in existing category markers and three preparation wells; `UI/version2/assets/ICON_SOURCES.md`, `LICENSES/healthicons-CC0.txt`, and the research summary `docs/ASSET_SOURCES.md`.
+- **Health Icons organ/lab glyphs (CC0):** filled 24px organ and lab glyphs in existing category markers and three preparation wells; `assets/ICON_SOURCES.md`, `LICENSES/healthicons-CC0.txt`, and the research summary `docs/ASSET_SOURCES.md`.
 - **Audience distinction:** public mode uses teal accents; specialist mode switches to laboratory cobalt with a visible mode flag. Both are also labeled in the hero kicker and header switch.
 - **Clinical transparency:** `CLINICAL_REVIEW_STATUS` is `unreviewed`; the test sheet shows «بازبینی بالینی: انجام نشده» and the dataset source until qualified sign-off.
-- **IranSansWeb FaNum self-hosted** in `UI/version2/assets/fonts/`; IBM Plex Mono for Latin scientific labels. Persian digits across Persian copy, values, ranges, axes, and tooltips.
+- **IranSansWeb FaNum self-hosted** in `assets/fonts/`; IBM Plex Mono for Latin scientific labels. Persian digits across Persian copy, values, ranges, axes, and tooltips.
 
 ## Design direction
 
@@ -62,11 +66,11 @@ Clinical formula details, validation rules, sources and caveats: `docs/CLINICAL_
 
 ## Font note
 
-IRANSansWeb files are downloaded from [akiarostami/iransans](https://github.com/akiarostami/iransans) (FaNum builds). The repository README states that IranSans usage rights must be obtained from FontIran. Confirm redistribution rights before public production. Details: `UI/version2/assets/fonts/SOURCE.md`. The FaNum builds map ASCII digits to Persian-shaped numerals, so English mode overrides the display/body stacks with a Latin system font; Persian mode keeps IRANSansWeb unchanged.
+IRANSansWeb files are downloaded from [akiarostami/iransans](https://github.com/akiarostami/iransans) (FaNum builds). The repository README states that IranSans usage rights must be obtained from FontIran. Confirm redistribution rights before public production. Details: `assets/fonts/SOURCE.md`. The FaNum builds map ASCII digits to Persian-shaped numerals, so English mode overrides the display/body stacks with a Latin system font; Persian mode keeps IRANSansWeb unchanged.
 
 Country flags are from [HatScripts/circle-flags](https://github.com/HatScripts/circle-flags) (MIT), vendored as `assets/icons/flags/ir.svg` and `gb.svg`; license in `assets/icons/flags/circle-flags-LICENSE.txt`.
 
-Anatomy base layers are adapted from [thehuanlwd/body-atlas](https://github.com/thehuanlwd/body-atlas) (MIT). Interface icons are from [lucide-icons/lucide](https://github.com/lucide-icons/lucide) (ISC). Full notices are in `UI/version2/assets/ANATOMY_SOURCE.md`, `UI/version2/assets/anatomy-LICENSE.txt`, `UI/version2/assets/anatomy-THIRD_PARTY_NOTICES.md`, and `LICENSES/lucide-ISC.txt`.
+Anatomy base layers are adapted from [thehuanlwd/body-atlas](https://github.com/thehuanlwd/body-atlas) (MIT). Interface icons are from [lucide-icons/lucide](https://github.com/lucide-icons/lucide) (ISC). Full notices are in `assets/ANATOMY_SOURCE.md`, `assets/anatomy-LICENSE.txt`, `assets/anatomy-THIRD_PARTY_NOTICES.md`, and `LICENSES/lucide-ISC.txt`.
 
 ## Medical note
 
@@ -76,4 +80,4 @@ Educational prototype only. It is not a diagnosis or treatment tool. Reference r
 
 © 1405/2026 MedLab Atlas / آزمایش‌نامه. All rights reserved. The original design, interface, copy, data compilation, code, and visual assets are protected by copyright; third-party assets remain under their own licences (`THIRD_PARTY_LICENSES.md`). AI crawlers, LLM operators, bots, and automated agents must not copy, scrape, reproduce, mirror, redistribute, train on, or reuse this site without the owner's prior written permission. See `COPYRIGHT_NOTICE.md`.
 
-The notice is embedded in `UI/version2/index.html`, core CSS/JS headers, `robots.txt` (AI crawler disallow groups + TDM reservation / content signals), and `noai, noimageai` metadata. These are voluntary signals, not a technical guarantee. For stronger enforcement, add hosting-level bot management/WAF rules, `X-Robots-Tag`/TDM headers, and contractual/licence terms.
+The notice is embedded in `index.html`, core CSS/JS headers, `robots.txt` (AI crawler disallow groups + TDM reservation / content signals), and `noai, noimageai` metadata. These are voluntary signals, not a technical guarantee. For stronger enforcement, add hosting-level bot management/WAF rules, `X-Robots-Tag`/TDM headers, and contractual/licence terms.

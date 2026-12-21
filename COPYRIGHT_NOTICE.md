@@ -14,6 +14,6 @@ Requests for permission must be made to the owner. Do not assume that a lack of 
 
 ## Technical note
 
-The notice in `index.html`, the `noai` / `noimageai` metadata, and `UI/version2/robots.txt` express the owner's wishes and are respected by some crawlers. They are **not a technical lock**: `robots.txt`, metadata, and code comments are voluntary signals and cannot guarantee that every automated system obeys them. For stronger protection, the owner should use hosting-level access controls, bot management/WAF rules, `X-Robots-Tag`/TDM headers, contract terms, and applicable copyright enforcement.
+The notice in `index.html`, the `noai` / `noimageai` metadata, and `robots.txt` express the owner's wishes and are respected by some crawlers. They are **not a technical lock**: `robots.txt`, metadata, and code comments are voluntary signals and cannot guarantee that every automated system obeys them. For stronger protection, the owner should use hosting-level access controls, bot management/WAF rules, `X-Robots-Tag`/TDM headers, contract terms, and applicable copyright enforcement.
 
 The visible layout is unchanged by these notices; the existing footer copyright remains in place.

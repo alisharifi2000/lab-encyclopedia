@@ -21,10 +21,10 @@ Neither brand’s logo, trade dress, copy, or assets are copied. The structure a
 
 | File | Use |
 |---|---|
-| `UI/version2/assets/logo-mark.svg` | Header mark on light paper |
-| `UI/version2/assets/logo-mark-inverse.svg` | Footer mark on dark ink |
-| `UI/version2/assets/favicon.svg` | Browser tab icon |
-| `UI/version2/assets/logo.svg` | Full lockup for documentation / external use |
+| `assets/logo-mark.svg` | Header mark on light paper |
+| `assets/logo-mark-inverse.svg` | Footer mark on dark ink |
+| `assets/favicon.svg` | Browser tab icon |
+| `assets/logo.svg` | Full lockup for documentation / external use |
 
 Usage: keep clear space equal to the cap ring diameter; use the inverse mark on dark surfaces; do not mirror, recolor the liquid, add a gradient, or place the magenta tick on a magenta background. Header wordmark uses IRANSans 900; the Latin sub-lockup uses IBM Plex Mono.
 
@@ -75,7 +75,7 @@ Three access paths are explicit on the home tab and in the header:
 
 ## 5. Design tokens
 
-Source of truth: `UI/version2/css/tokens.css`. Components use `var(--…)`; no raw hex/rgb colors in `styles.css` (checked with grep; only SVG tube shading uses local `<linearGradient>` stops inside the illustration).
+Source of truth: `css/tokens.css`. Components use `var(--…)`; no raw hex/rgb colors in `styles.css` (checked with grep; only SVG tube shading uses local `<linearGradient>` stops inside the illustration).
 
 ### Color
 
@@ -104,7 +104,7 @@ Status colors are semantic tokens: `--status-normal*`, `--status-borderline*`, `
 
 ### Typography
 
-- **Persian UI & display:** self-hosted `IRANSansWeb` FaNum builds in `UI/version2/assets/fonts/` (weights 300, 400, 500, 600/700, 800, 900). Source: [akiarostami/iransans](https://github.com/akiarostami/iransans); licensing note in `assets/fonts/SOURCE.md`.
+- **Persian UI & display:** self-hosted `IRANSansWeb` FaNum builds in `assets/fonts/` (weights 300, 400, 500, 600/700, 800, 900). Source: [akiarostami/iransans](https://github.com/akiarostami/iransans); licensing note in `assets/fonts/SOURCE.md`.
 - **Latin scientific labels / codes:** `IBM Plex Mono` from Google Fonts (only Latin labels, abbreviations, codes, references).
 - **Display:** `--fs-display: clamp(2.2rem, 1.45rem + 2.6vw, 3.75rem)`, H1 weight 800, line-height 1.3.
 - **Section H2:** `--fs-h2: clamp(1.7rem, 1.35rem + 1.3vw, 2.45rem)`, weight 700.
@@ -199,7 +199,7 @@ Scales: FIB-4 0–5 (<1.3 / 1.3–2.67 / >2.67; age ≥65 uses 2.0 bands), Frami
 
 ## 10. Content and medical safety
 
-- 18 tests, 10 packages, 8 preparation conditions, 8 categories/organs, from the original data files retained in `UI/version2/js/` (the former v1 baseline was removed on client request).
+- 18 tests, 10 packages, 8 preparation conditions, 8 categories/organs, from the original data files retained in `js/` (the former v1 baseline was removed on client request).
 - No backend, no login, no price data, no user data collection. Audience preference is the only localStorage key (`medlab_aud`).
 - Educational disclaimer is present in the detail sheet and footer; result reader repeats “not a diagnosis”. Reference ranges vary by lab/method and the official lab report is authoritative.
 - References are shown as supplied by the dataset. No reviewer names or clinical approval claims are invented.
@@ -209,8 +209,9 @@ Scales: FIB-4 0–5 (<1.3 / 1.3–2.67 / >2.67; age ≥65 uses 2.0 bands), Frami
 ## 11. File map
 
 ```
-UI/version2/
+Repository root (GitHub Pages site):
   index.html
+  robots.txt, _headers, .nojekyll
   assets/logo*.svg, favicon.svg
   assets/anatomy-body.svg + ANATOMY_SOURCE.md + anatomy-LICENSE.txt + anatomy-THIRD_PARTY_NOTICES.md
   assets/icons/lucide-sprite.svg
@@ -228,7 +229,7 @@ UI/version2/
   docs/CLINICAL_TOOLS.md, docs/AI_CHAT_REFERENCES.md, docs/BILINGUAL.md
 ```
 
-`UI/version2/` is the only active UI; the former v1 baseline and its archive were removed on client request.
+The repository root is the only active site (served by GitHub Pages from `main` / root); the former v1 baseline and its archive were removed on client request.
 
 ## 12. Verification and senior review
 

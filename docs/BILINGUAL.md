@@ -1,6 +1,6 @@
 # Bilingual Persian / English layer
 
-The bilingual feature is implemented only in `UI/version2/`, the single active UI. The former version 1 baseline was removed on client request (2026-12-21).
+The bilingual feature is implemented only in the repository-root site, the single active UI. The former version 1 baseline was removed on client request (2026-12-21).
 
 ## Switch and persistence
 

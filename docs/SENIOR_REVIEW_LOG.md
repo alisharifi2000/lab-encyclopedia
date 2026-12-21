@@ -88,7 +88,7 @@ Senior's first desktop critique estimated **8.2/10** before the detail/visual/ac
 - Added `js/i18n.js`, `en-ui.js`, `en-data-tests.js`, `en-data-packages.js`; vendored `assets/icons/flags/ir.svg` and `gb.svg` from MIT circle-flags. Header/mobile flag switch persists `medlab_lang`, reloads preserving hash and updates `html lang/dir`.
 - English mode uses Latin digits and a Latin system font stack because the self-hosted FaNum font maps ASCII digits to Persian glyphs; Persian mode unchanged. Dataset overlay covers all 18 tests/meta and 10 packages/conditions; UI dictionary/patterns cover static/dynamic strings; calculators/AI use source-level English branches.
 - QA: English 7 tabs + 18/18 test sheets + dialogs + calculators + AI demos show 0 Persian text/attrs, ECharts options no Persian, 0 console errors, no overflow; flag switch and Persian regression pass; axe zero on English home/tests/calculators/CBC detail.
-- Version 1 was the untouched baseline until the client requested its removal on 2026-12-21; only `UI/version2/` remains.
+- Version 1 was the untouched baseline until the client requested its removal on 2026-12-21; the repository root is now the only active site.
 
 ## Lab-test card redesign follow-up (calls 16–17)
 
@@ -99,7 +99,7 @@ Senior's first desktop critique estimated **8.2/10** before the detail/visual/ac
 
 ## Owner-organization band follow-up (call 18)
 
-- Client supplied TUMS and EMRI logos from the former `UI/version1/logo/` (v1 later removed; copies retained in `UI/version2/assets/logos/`) and stated the platform is for these two organizations, then clarified they are like owners.
+- Client supplied TUMS and EMRI logos from the former `UI/version1/logo/` (v1 later removed; copies retained in `assets/logos/`) and stated the platform is for these two organizations, then clarified they are like owners.
 - Senior advised: keep owners at bottom of landing as provenance band after #paths (not hero/header/dark footer), wording «نهادهای تولیدکننده» / PUBLISHED BY, drop redundant title/intro, replace cards with one flat co-brand lockup (TUMS parent first, EMRI second, logical hairline divider), original colors, 56px/52px height, alt-only names, small `EMRI · TUMS` caption in English only.
 - Implemented `#owners` sibling section in home (`TAB_SECTIONS.home = ['home','paths','owners']`), `.landing-owners` / `.owners-row`; removed old `.landing-partners` markup/CSS. Logo copies in `assets/logos/`, provenance `assets/logos/SOURCE.md`. English alt/eyebrow via i18n exact entries.
 
